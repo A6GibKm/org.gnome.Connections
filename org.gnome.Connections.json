@@ -247,14 +247,13 @@
             "buildsystem": "meson",
             "sources": [
                 {
-                    "type": "git",
-                    "url": "https://gitlab.gnome.org/GNOME/gnome-connections.git",
-                    "commit": "c0811cd6d4397f5adbae8c5065f7885127445d4e",
+                    "type": "archive",
+                    "url": "https://download.gnome.org/sources/gnome-connections/51/gnome-connections-51.0.tar.xz",
+                    "sha256": "e3a73728cf30f1e542aed3aa4f18a342e09349b97fe01dfaef86e1603e53af3c",
                     "x-checker-data": {
-                        "type": "git",
-                        "tag-pattern": "^([\\d.]+)$"
-                    },
-                    "tag": "51.0"
+                        "type": "gnome",
+                        "tag-pattern": "gnome-connections"
+                    }
                 }
             ]
         }
